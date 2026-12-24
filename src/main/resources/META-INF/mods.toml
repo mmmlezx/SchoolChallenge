@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="schoolchallenge"
+version="1.0.0"
+displayName="School Challenge"
+authors="SchoolChallenge"
+description='''
+A multiplayer-friendly Minecraft quiz mod. Players receive different questions at the same time.
+'''
+
+[[dependencies.schoolchallenge]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.schoolchallenge]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
