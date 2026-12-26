@@ -30,7 +30,7 @@ minecraft {
 repositories { }
 
 dependencies {
-    minecraft 'net.minecraftforge:forge:1.20.1-47.4.32'
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.20'
 }
 
 tasks.named('jar', Jar).configure {
